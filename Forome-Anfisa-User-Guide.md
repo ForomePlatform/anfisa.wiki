@@ -1,1 +1,1 @@
-Draft Version of the User Guide in [Google Doc](https://docs.google.com/document/d/1IPyiYoEjelCSvbFmlyXQLpXJl3mje3S5NKePPYA6gAs/edit?usp=sharing)
+Draft Version of the User Guide in [Google Doc](https://docs.google.com/document/d/1qHXIJSDzoMr7EtcNO7aYOul9cyXictSjt4YU-SNIk98/edit?usp=sharing)
